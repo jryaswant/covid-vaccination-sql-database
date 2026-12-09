@@ -32,7 +32,7 @@ I designed an **ER model** and normalised the data into linked tables, each with
 |---|---|---|
 | 1 | How did vaccination totals grow year on year (June 2021 → 2022 → 2023) for each country? | CTEs, self-joins, `NULLIF` for safe division |
 | 2 | Which countries grew faster than the global average each quarter? | Date functions (`STRFTIME`), `CASE` quarters, period-over-period joins |
-| 3 | For each vaccine type, which 5 countries held the largest share? | Window function `ROW_NUMBER() OVER (PARTITION BY …)` |
+| 3 | For each vaccine type, which 5 countries held the largest share? | Ranking within each vaccine group |
 | 4 | How does each country's monthly total compare with the average for its data source? | Multi-table joins, ratios to a benchmark |
 | 5 | Which of the top 3 vaccines (Pfizer, Moderna, AstraZeneca) rolled out fastest in 2022–23? | Date filtering, ranking, daily increments |
 
